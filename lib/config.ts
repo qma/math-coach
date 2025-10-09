@@ -7,15 +7,21 @@ export const CREATE_SESSION_ENDPOINT = "/api/create-session";
 
 export const STARTER_PROMPTS: StartScreenPrompt[] = [
   {
-    label: "What can you do?",
-    prompt: "What can you do?",
+    label: "How many trailing zeros are in 100!",
+    prompt: "How many trailing zeros are in 100!",
+    icon: "circle-question",
+  },
+
+  {
+    label: "Find n such that sum of its digits is n/57",
+    prompt: "Find n such that sum of its digits is n/57",
     icon: "circle-question",
   },
 ];
 
-export const PLACEHOLDER_INPUT = "Ask anything...";
+export const PLACEHOLDER_INPUT = "Ask any math question...";
 
-export const GREETING = "How can I help you today?";
+export const GREETING = "I can help you with any math problem!";
 
 export const getThemeConfig = (theme: ColorScheme): ThemeOption => ({
   color: {
